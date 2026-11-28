@@ -1,6 +1,6 @@
 {
  "policy_id": "ETF_HOSTED_MARKET_DATA_V1",
- "generated_at_utc": "2026-11-28T03:55:35+00:00",
+ "generated_at_utc": "2026-11-28T21:44:54+00:00",
  "mode": "FULL",
  "fund_count": 1084,
  "quality_summary": {
@@ -149,7 +149,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -329,7 +329,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2008-11-11",
    "sessions": 4539,
-   "close": 107.563,
+   "close": 107.56,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -425,7 +425,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -471,7 +471,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -494,7 +494,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -977,7 +977,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -1920,7 +1920,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -2357,7 +2357,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -2518,7 +2518,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -2840,7 +2840,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -3047,7 +3047,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -3141,7 +3141,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -3555,7 +3555,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -3992,7 +3992,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -4958,7 +4958,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -5667,7 +5667,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2007-02-23",
    "sessions": 4973,
-   "close": 74.4152,
+   "close": 74.42,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -6173,7 +6173,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2011-04-19",
    "sessions": 3926,
-   "close": 84.8469,
+   "close": 84.85,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -6292,7 +6292,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -6311,7 +6311,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2007-05-10",
    "sessions": 4920,
-   "close": 134.819,
+   "close": 134.82,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -6361,7 +6361,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -6499,7 +6499,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -6591,7 +6591,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -7005,7 +7005,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -7143,7 +7143,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -7231,7 +7231,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2017-11-03",
    "sessions": 2278,
-   "close": 46.1499,
+   "close": 46.15,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -7415,7 +7415,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2007-05-10",
    "sessions": 4920,
-   "close": 139.873,
+   "close": 139.87,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -7438,7 +7438,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2011-04-20",
    "sessions": 3925,
-   "close": 95.8844,
+   "close": 95.88,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -7557,7 +7557,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -8335,7 +8335,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2007-05-10",
    "sessions": 4920,
-   "close": 136.501,
+   "close": 136.5,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -8542,7 +8542,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2007-01-31",
    "sessions": 4989,
-   "close": 74.9304,
+   "close": 74.93,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -8638,7 +8638,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -8841,7 +8841,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2017-07-10",
    "sessions": 2361,
-   "close": 85.4625,
+   "close": 85.463,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -8868,7 +8868,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -8891,7 +8891,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9029,7 +9029,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9190,7 +9190,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9512,7 +9512,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9903,7 +9903,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9926,7 +9926,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -9949,7 +9949,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10087,7 +10087,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10110,7 +10110,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10133,7 +10133,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10156,7 +10156,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10363,7 +10363,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -10984,7 +10984,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -11078,7 +11078,7 @@
     "status": "PASS",
     "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
-    "cumulative_gap_3y": 0.0
+    "cumulative_gap_3y": 1e-06
    },
    "print_errors_removed": []
   },
@@ -11145,7 +11145,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -11256,7 +11256,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2000-07-28",
    "sessions": 6623,
-   "close": 162.357,
+   "close": 162.36,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -11444,7 +11444,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -12341,7 +12341,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -12525,7 +12525,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -12872,7 +12872,7 @@
     "status": "PASS",
     "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
-    "cumulative_gap_3y": 0.0
+    "cumulative_gap_3y": 1e-06
    },
    "print_errors_removed": []
   },
@@ -12893,7 +12893,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13031,7 +13031,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13123,7 +13123,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13307,7 +13307,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13330,7 +13330,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13353,7 +13353,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13376,7 +13376,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13521,25 +13521,25 @@
     "cumulative_gap_3y": 0.0,
     "worst_days": [
      {
-      "day": "2024-03-20",
+      "day": "2024-02-29",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 68.916
+      "close": 68.15
      },
      {
-      "day": "2023-12-28",
+      "day": "2024-04-09",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 66.64
+      "close": 68.67
      },
      {
-      "day": "2024-08-22",
+      "day": "2023-12-22",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 70.03
+      "close": 66.13
      }
     ]
    },
@@ -13677,7 +13677,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -13884,7 +13884,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -14068,7 +14068,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2014-01-23",
    "sessions": 3232,
-   "close": 94.4841,
+   "close": 94.48,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -14233,7 +14233,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -14463,7 +14463,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -14716,7 +14716,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -14854,7 +14854,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -14969,7 +14969,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -15475,7 +15475,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -15615,7 +15615,7 @@
     "status": "PASS",
     "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
-    "cumulative_gap_3y": 1e-06
+    "cumulative_gap_3y": 0.0
    },
    "print_errors_removed": []
   },
@@ -15728,7 +15728,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -15797,7 +15797,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -15889,7 +15889,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -16050,7 +16050,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -16073,7 +16073,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -16234,7 +16234,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -17016,7 +17016,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -17386,7 +17386,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -17593,7 +17593,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -17846,7 +17846,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -17984,7 +17984,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -18789,7 +18789,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -18973,7 +18973,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19019,7 +19019,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19134,7 +19134,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19368,7 +19368,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 2e-06,
     "cumulative_gap_1y": 1e-06,
     "cumulative_gap_3y": 0.0
    },
@@ -19414,7 +19414,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19667,7 +19667,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19690,7 +19690,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -19943,7 +19943,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -20445,7 +20445,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2009-08-21",
    "sessions": 4344,
-   "close": 51.935,
+   "close": 51.94,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -20698,11 +20698,11 @@
    "as_of_date": "2026-11-27",
    "first_date": "2018-09-12",
    "sessions": 2064,
-   "close": 48.9649,
+   "close": 48.96,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -20863,7 +20863,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -20886,7 +20886,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -20978,7 +20978,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -21116,7 +21116,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -21461,7 +21461,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -21507,7 +21507,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -21530,7 +21530,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -21829,7 +21829,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -22473,7 +22473,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -22566,7 +22566,7 @@
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 2e-06,
-    "cumulative_gap_1y": 0.0,
+    "cumulative_gap_1y": 1e-06,
     "cumulative_gap_3y": 0.0
    },
    "print_errors_removed": []
@@ -22745,7 +22745,7 @@
    "as_of_date": "2026-11-27",
    "first_date": "2012-10-25",
    "sessions": 3542,
-   "close": 242.881,
+   "close": 242.88,
    "failures": [],
    "reconciliation": {
     "status": "PASS",
@@ -22818,7 +22818,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -22933,7 +22933,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -23209,7 +23209,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -23324,7 +23324,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -23416,7 +23416,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 0.0,
+    "max_daily_return_gap": 1e-06,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -23531,7 +23531,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
@@ -23876,7 +23876,7 @@
    "failures": [],
    "reconciliation": {
     "status": "PASS",
-    "max_daily_return_gap": 1e-06,
+    "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": 0.0,
     "cumulative_gap_3y": 0.0
    },
