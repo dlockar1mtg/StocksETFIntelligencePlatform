@@ -1,24 +1,24 @@
 {
  "policy_id": "ETF_PROVISIONAL_RANKING_V1",
- "generated_at_utc": "2026-12-03T21:45:47+00:00",
- "panel_rows": 191242,
+ "generated_at_utc": "2026-12-05T03:51:13+00:00",
+ "panel_rows": 191150,
  "funds": 1077,
  "walk_forward": {
   "12m": {
    "results": {},
    "factor_ic_full_sample": {
     "mom_12_1": {
-     "mean_ic": -0.0034,
+     "mean_ic": -0.0033,
      "t_yearly": -0.11,
      "years": 23
     },
     "mom_6": {
      "mean_ic": 0.0158,
-     "t_yearly": 0.55,
+     "t_yearly": 0.56,
      "years": 23
     },
     "trend_200": {
-     "mean_ic": 0.0268,
+     "mean_ic": 0.0269,
      "t_yearly": 0.84,
      "years": 23
     },
@@ -33,7 +33,7 @@
      "years": 23
     },
     "maxdd_3y": {
-     "mean_ic": -0.0523,
+     "mean_ic": -0.0524,
      "t_yearly": -1.38,
      "years": 23
     },
@@ -43,7 +43,7 @@
      "years": 23
     },
     "yield_12m": {
-     "mean_ic": -0.0012,
+     "mean_ic": -0.0013,
      "t_yearly": -0.05,
      "years": 23
     }
@@ -187,7 +187,7 @@
    "factor_ic_full_sample": {
     "mom_12_1": {
      "mean_ic": 0.0282,
-     "t_yearly": 0.91,
+     "t_yearly": 0.92,
      "years": 21
     },
     "mom_6": {
@@ -217,7 +217,7 @@
     },
     "dd_now": {
      "mean_ic": 0.0258,
-     "t_yearly": 0.86,
+     "t_yearly": 0.87,
      "years": 21
     },
     "yield_12m": {
@@ -383,10 +383,10 @@
    },
    "_now": {
     "month": "2026-11",
-    "trend": 0.9967,
-    "stretch": 1.0821,
-    "dd": -0.0152,
-    "mom": 0.0005
+    "trend": 0.9966,
+    "stretch": 1.0822,
+    "dd": -0.0153,
+    "mom": 0.0004
    }
   },
   "OTHER": {
@@ -434,8 +434,8 @@
  "cost_test": {
   "12m": {
    "test_years": 7,
-   "mean_ic": 0.0234,
-   "t_yearly": 0.58,
+   "mean_ic": 0.0237,
+   "t_yearly": 0.59,
    "cheapest_quintile_mean_excess": 0.0026,
    "most_expensive_quintile_mean_excess": 0.0087,
    "share_years_cheapest_beats_median": 0.429,
@@ -452,13 +452,13 @@
      "most_expensive": 0.0072
     },
     "2021": {
-     "ic": 0.037,
-     "cheapest": -0.0134,
+     "ic": 0.036,
+     "cheapest": -0.0133,
      "most_expensive": -0.0441
     },
     "2022": {
-     "ic": -0.017,
-     "cheapest": 0.0045,
+     "ic": -0.014,
+     "cheapest": 0.0044,
      "most_expensive": 0.0281
     },
     "2023": {
@@ -498,13 +498,13 @@
      "most_expensive": -0.0207
     },
     "2021": {
-     "ic": 0.025,
-     "cheapest": -0.0059,
+     "ic": 0.024,
+     "cheapest": -0.0058,
      "most_expensive": -0.0178
     },
     "2022": {
      "ic": -0.117,
-     "cheapest": -0.0047,
+     "cheapest": -0.0048,
      "most_expensive": 0.0418
     },
     "2023": {
