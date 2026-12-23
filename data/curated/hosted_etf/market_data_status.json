@@ -1,18 +1,18 @@
 {
  "policy_id": "ETF_HOSTED_MARKET_DATA_V1",
- "generated_at_utc": "2026-12-23T02:21:29+00:00",
+ "generated_at_utc": "2026-12-23T11:32:53+00:00",
  "mode": "INCREMENTAL",
  "fund_count": 1084,
  "quality_summary": {
   "PASS": 0,
-  "PROVISIONAL": 1080,
-  "QUARANTINED": 4,
+  "PROVISIONAL": 1034,
+  "QUARANTINED": 50,
   "BLOCKED": 0
  },
  "freshness_summary": {
   "CURRENT": 47,
-  "AGING": 1029,
-  "STALE": 8,
+  "AGING": 1030,
+  "STALE": 7,
   "UNKNOWN": 0
  },
  "feature_rows": 197574,
@@ -898,19 +898,44 @@
    "mode": "INCREMENTAL",
    "name": "Avantis Short-Term Fixed Income ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2020-10-15",
    "sessions": 1554,
    "close": 45.54,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.76
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.797
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.59
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -1839,19 +1864,44 @@
    "mode": "INCREMENTAL",
    "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2019-09-13",
    "sessions": 1829,
    "close": 21.8948,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.865
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.94
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.98
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -1885,18 +1935,19 @@
    "mode": "INCREMENTAL",
    "name": "Invesco BulletShares (R) 2026 Municipal Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "QUARANTINED",
-   "accepted_this_run": false,
-   "freshness_state": "STALE",
-   "as_of_date": "2026-12-16",
+   "quality_status": "PROVISIONAL",
+   "accepted_this_run": true,
+   "freshness_state": "AGING",
+   "as_of_date": "2026-12-21",
    "first_date": "2019-09-26",
-   "sessions": 1816,
+   "sessions": 1818,
    "close": 23.395,
-   "failures": [
-    "total return does not reconcile with the provider's adjusted close"
-   ],
+   "failures": [],
    "reconciliation": {
-    "status": "FAIL"
+    "status": "PASS",
+    "max_daily_return_gap": 0.0,
+    "cumulative_gap_1y": null,
+    "cumulative_gap_3y": null
    },
    "print_errors_removed": []
   },
@@ -2160,19 +2211,44 @@
    "mode": "INCREMENTAL",
    "name": "VictoryShares US EQ Income Enhanced Volatility Wtd ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2014-07-02",
    "sessions": 3138,
    "close": 74.4415,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 72.257
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 72.352
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 73.072
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -3402,19 +3478,44 @@
    "mode": "INCREMENTAL",
    "name": "WisdomTree International SmallCap Dividend Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2006-06-16",
    "sessions": 5162,
    "close": 83.09,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 81.98
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 81.86
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 82.17
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -5702,19 +5803,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Multi Cap Growth AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-11",
    "sessions": 4936,
    "close": 174.85,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 168.17
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 169.81
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 174.69
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -6162,19 +6288,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Developed Markets Ex-US AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2011-04-19",
    "sessions": 3943,
    "close": 83.9766,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 80.95
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 82.47
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 1.324,
+      "split": 1.0,
+      "close": 82.41
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -7197,19 +7348,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Managed Municipal ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2014-05-15",
    "sessions": 3171,
    "close": 48.29,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 48.83
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 48.68
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 48.67
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -7220,19 +7396,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Municipal High Income ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-11-03",
    "sessions": 2295,
    "close": 44.57,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 44.9
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.22
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.17
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -7404,19 +7605,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Mid Cap Core AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-10",
    "sessions": 4937,
    "close": 134.6676,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 132.38
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 131.14
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.523,
+      "split": 1.0,
+      "close": 133.62
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -7427,19 +7653,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Mid Cap Growth AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2011-04-20",
    "sessions": 3942,
    "close": 97.1428,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 96.63
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 93.3
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 94.31
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -7611,19 +7862,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Short Duration Managed Municipal ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2018-11-27",
    "sessions": 2028,
    "close": 19.53,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 19.62
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.054,
+      "split": 1.0,
+      "close": 19.6
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 19.6
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8094,19 +8370,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Health Care AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-10",
    "sessions": 4937,
    "close": 134.73,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 131.14
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 132.71
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 132.38
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8209,19 +8510,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Industrials/Producer Durables AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-10",
    "sessions": 4937,
    "close": 85.62,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.186,
+      "split": 1.0,
+      "close": 85.68
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 82.69
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 85.46
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8255,19 +8581,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Materials AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-11",
    "sessions": 4936,
    "close": 69.53,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 68.12
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 66.72
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 69.74
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8278,19 +8629,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Small Cap Growth AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2011-04-20",
    "sessions": 3942,
    "close": 111.67,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.085,
+      "split": 1.0,
+      "close": 109.27
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 111.55
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 112.81
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8324,19 +8700,44 @@
    "mode": "INCREMENTAL",
    "name": "First Trust Small Cap Core AlphaDEX Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-05-10",
    "sessions": 4937,
    "close": 130.63,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 130.79
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 131.05
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 129.0
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8531,19 +8932,44 @@
    "mode": "INCREMENTAL",
    "name": "State Street SPDR S&P Global Infrastructure ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-01-31",
    "sessions": 5006,
    "close": 73.84,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 72.82
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 73.38
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 73.31
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -8830,19 +9256,44 @@
    "mode": "INCREMENTAL",
    "name": "Goldman Sachs ActiveBeta U.S. Small Cap Equity ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-07-10",
    "sessions": 2378,
    "close": 83.63,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 83.16
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 83.728
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 80.64
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -9060,19 +9511,44 @@
    "mode": "INCREMENTAL",
    "name": "State Street SPDR S&P International Small Cap ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-04-26",
    "sessions": 4947,
    "close": 42.24,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 42.54
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 41.71
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 42.45
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -9405,19 +9881,44 @@
    "mode": "INCREMENTAL",
    "name": "Hartford Municipal Opportunities ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-12-14",
    "sessions": 2267,
    "close": 37.32,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 37.71
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 37.74
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 37.78
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -9727,19 +10228,44 @@
    "mode": "INCREMENTAL",
    "name": "Counterpoint High Yield Trend ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2020-01-22",
    "sessions": 1740,
    "close": 20.67,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 20.66
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 20.662
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 20.665
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -11176,19 +11702,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares S&P Mid-Cap 400 Growth ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2000-07-28",
    "sessions": 6640,
    "close": 107.84,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.24,
+      "split": 1.0,
+      "close": 104.06
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 105.66
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 108.62
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -11245,19 +11796,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares S&P Small-Cap 600 Growth ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2000-07-28",
    "sessions": 6640,
    "close": 160.39,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 160.87
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 157.61
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 156.14
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -11406,19 +11982,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares Morningstar Mid-Cap ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2004-07-13",
    "sessions": 5649,
    "close": 95.64,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 95.91
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 93.25
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 92.42
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -11935,19 +12536,44 @@
    "mode": "INCREMENTAL",
    "name": "VanEck Intermediate Muni ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2007-12-06",
    "sessions": 4791,
    "close": 44.85,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.08
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.24
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 45.17
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -13154,19 +13780,44 @@
    "mode": "INCREMENTAL",
    "name": "John Hancock Multifactor Developed International ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2016-12-22",
    "sessions": 2513,
    "close": 43.08,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 41.69
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 41.57
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 42.31
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -13292,19 +13943,44 @@
    "mode": "INCREMENTAL",
    "name": "JPMorgan Ultra-Short Municipal Income ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2018-10-22",
    "sessions": 2053,
    "close": 50.79,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 50.81
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 50.81
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 50.78
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -13516,25 +14192,25 @@
     "cumulative_gap_3y": 0.0,
     "worst_days": [
      {
-      "day": "2025-04-15",
+      "day": "2024-02-13",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 67.09
+      "close": 65.53
      },
      {
-      "day": "2024-12-16",
+      "day": "2024-03-05",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 79.57
+      "close": 67.831
      },
      {
-      "day": "2024-08-12",
+      "day": "2024-02-14",
       "gap": 0.0,
       "dividend": 0.0,
       "split": 1.0,
-      "close": 66.657
+      "close": 66.8
      }
     ]
    },
@@ -13570,19 +14246,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares Global Utilities ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2006-09-22",
    "sessions": 5094,
    "close": 82.25,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 80.84
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 81.17
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 81.15
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -14053,19 +14754,44 @@
    "mode": "INCREMENTAL",
    "name": "PIMCO Enhanced Low Duration Active Exchange-Traded Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2014-01-23",
    "sessions": 3249,
    "close": 94.22,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 94.21
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 94.39
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 94.25
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -14122,19 +14848,44 @@
    "mode": "INCREMENTAL",
    "name": "State Street SPDR US Large Cap Low Volatility Index ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2013-02-21",
    "sessions": 3481,
    "close": 190.65,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 189.91
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 186.68
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 189.73
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -14605,19 +15356,44 @@
    "mode": "INCREMENTAL",
    "name": "VanEck Long Muni ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2008-01-10",
    "sessions": 4768,
    "close": 16.23,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 16.45
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 16.38
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 16.43
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -14697,19 +15473,44 @@
    "mode": "INCREMENTAL",
    "name": "NYLI MacKay Muni Intermediate ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-10-18",
    "sessions": 2307,
    "close": 23.26,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.36
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.44
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.38
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -14973,19 +15774,44 @@
    "mode": "INCREMENTAL",
    "name": "Virtus Newfleet Multi-Sector Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2015-08-11",
    "sessions": 2859,
    "close": 21.96,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 22.02
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 22.06
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 22.08
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -15111,19 +15937,44 @@
    "mode": "INCREMENTAL",
    "name": "Nuveen ESG U.S. Aggregate Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-10-03",
    "sessions": 2318,
    "close": 21.3,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.46
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.52
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 21.47
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -15180,19 +16031,44 @@
    "mode": "INCREMENTAL",
    "name": "Nuveen ESG Large-Cap Growth ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2016-12-22",
    "sessions": 2513,
    "close": 103.11,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 99.0
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 96.56
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 103.23
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -15203,19 +16079,44 @@
    "mode": "INCREMENTAL",
    "name": "Nuveen ESG Large-Cap Value ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-01-10",
    "sessions": 2502,
    "close": 52.35,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.855,
+      "split": 1.0,
+      "close": 51.97
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 52.19
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 51.47
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -16261,19 +17162,44 @@
    "mode": "INCREMENTAL",
    "name": "Principal U.S. Small-Cap ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2016-09-22",
    "sessions": 2577,
    "close": 66.01,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 66.22
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 64.43
+     },
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 64.64
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -16284,19 +17210,44 @@
    "mode": "INCREMENTAL",
    "name": "Pacer Swan SOS Fund of Funds ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2020-12-30",
    "sessions": 1502,
    "close": 34.6,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 33.805
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 33.3
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 34.23
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -17825,19 +18776,44 @@
    "mode": "INCREMENTAL",
    "name": "Invesco S&P SmallCap 600 Revenue ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2008-02-22",
    "sessions": 4739,
    "close": 55.205,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 54.68
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 54.81
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.212,
+      "split": 1.0,
+      "close": 55.38
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -19228,19 +20204,44 @@
    "mode": "INCREMENTAL",
    "name": "PIMCO Short Term Municipal Bond Active Exchange-Traded Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2010-02-03",
    "sessions": 4248,
    "close": 49.83,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 49.97
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 49.94
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 49.92
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -20424,19 +21425,44 @@
    "mode": "INCREMENTAL",
    "name": "PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2009-08-21",
    "sessions": 4361,
    "close": 51.49,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 51.58
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 51.42
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 51.46
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -20447,19 +21473,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares Short-Term National Muni Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2008-11-19",
    "sessions": 4550,
    "close": 105.03,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-14",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 105.37
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 105.42
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 105.36
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -20493,19 +21544,44 @@
    "mode": "INCREMENTAL",
    "name": "iShares ESG 1-5 Year USD Corporate Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-07-18",
    "sessions": 2372,
    "close": 24.34,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 24.455
+     },
+     {
+      "day": "2026-12-18",
+      "gap": 0.0,
+      "dividend": 0.106,
+      "split": 1.0,
+      "close": 24.34
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 24.485
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -20677,19 +21753,44 @@
    "mode": "INCREMENTAL",
    "name": "American Century Diversified Municipal Bond ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2018-09-12",
    "sessions": 2081,
    "close": 47.39,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 47.83
+     },
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 48.1
+     },
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 48.23
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -20838,19 +21939,44 @@
    "mode": "INCREMENTAL",
    "name": "Northern Trust iBoxx 3-Year Target Duration TIPS ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2011-09-23",
    "sessions": 3834,
    "close": 23.08,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.06
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.17
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 23.2
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -21896,19 +23022,44 @@
    "mode": "INCREMENTAL",
    "name": "VictoryShares US Small Mid Cap Value Momentum ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2017-10-27",
    "sessions": 2300,
    "close": 99.6412,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-11",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 99.19
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 98.83
+     },
+     {
+      "day": "2026-12-15",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 96.489
+     }
+    ]
    },
    "print_errors_removed": []
   },
@@ -22724,19 +23875,44 @@
    "mode": "INCREMENTAL",
    "name": "State Street SPDR S&P 1500 Value Tilt ETF",
    "instrument_type": "ETF",
-   "quality_status": "PROVISIONAL",
-   "accepted_this_run": true,
+   "quality_status": "QUARANTINED",
+   "accepted_this_run": false,
    "freshness_state": "CURRENT",
    "as_of_date": "2026-12-22",
    "first_date": "2012-10-25",
    "sessions": 3559,
    "close": 238.58,
-   "failures": [],
+   "failures": [
+    "provider changed or dropped stored closes without a split"
+   ],
    "reconciliation": {
     "status": "PASS",
     "max_daily_return_gap": 0.0,
     "cumulative_gap_1y": null,
-    "cumulative_gap_3y": null
+    "cumulative_gap_3y": null,
+    "worst_days": [
+     {
+      "day": "2026-12-16",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 230.27
+     },
+     {
+      "day": "2026-12-17",
+      "gap": 0.0,
+      "dividend": 0.0,
+      "split": 1.0,
+      "close": 234.9
+     },
+     {
+      "day": "2026-12-21",
+      "gap": 0.0,
+      "dividend": 1.139,
+      "split": 1.0,
+      "close": 238.27
+     }
+    ]
    },
    "print_errors_removed": []
   },
