@@ -1,44 +1,44 @@
 {
  "policy_id": "ETF_PROVISIONAL_RANKING_V1",
- "generated_at_utc": "2026-12-25T02:47:49+00:00",
- "panel_rows": 190872,
+ "generated_at_utc": "2026-12-26T19:04:06+00:00",
+ "panel_rows": 190785,
  "funds": 1077,
  "walk_forward": {
   "12m": {
    "results": {},
    "factor_ic_full_sample": {
     "mom_12_1": {
-     "mean_ic": -0.0034,
+     "mean_ic": -0.0033,
      "t_yearly": -0.11,
      "years": 23
     },
     "mom_6": {
-     "mean_ic": 0.0159,
+     "mean_ic": 0.016,
      "t_yearly": 0.56,
      "years": 23
     },
     "trend_200": {
-     "mean_ic": 0.027,
+     "mean_ic": 0.0272,
      "t_yearly": 0.85,
      "years": 23
     },
     "stretch_60m": {
-     "mean_ic": 0.0768,
+     "mean_ic": 0.0769,
      "t_yearly": 1.42,
      "years": 23
     },
     "vol_1y": {
-     "mean_ic": 0.0606,
+     "mean_ic": 0.0605,
      "t_yearly": 1.7,
      "years": 23
     },
     "maxdd_3y": {
      "mean_ic": -0.0524,
-     "t_yearly": -1.39,
+     "t_yearly": -1.38,
      "years": 23
     },
     "dd_now": {
-     "mean_ic": 0.0176,
+     "mean_ic": 0.0177,
      "t_yearly": 0.58,
      "years": 23
     },
@@ -82,7 +82,7 @@
        "bottom": 0.0031
       },
       "2022": {
-       "top": 0.0009,
+       "top": 0.0008,
        "bottom": 0.0044
       },
       "2023": {
@@ -110,7 +110,7 @@
       },
       "2023": {
        "top": 0.0015,
-       "bottom": -0.0121
+       "bottom": -0.0122
       }
      }
     },
@@ -191,12 +191,12 @@
      "years": 21
     },
     "mom_6": {
-     "mean_ic": 0.0394,
+     "mean_ic": 0.0393,
      "t_yearly": 1.04,
      "years": 21
     },
     "trend_200": {
-     "mean_ic": 0.0506,
+     "mean_ic": 0.0505,
      "t_yearly": 1.3,
      "years": 21
     },
@@ -207,7 +207,7 @@
     },
     "vol_1y": {
      "mean_ic": 0.0363,
-     "t_yearly": 1.25,
+     "t_yearly": 1.24,
      "years": 21
     },
     "maxdd_3y": {
@@ -216,7 +216,7 @@
      "years": 21
     },
     "dd_now": {
-     "mean_ic": 0.0257,
+     "mean_ic": 0.0258,
      "t_yearly": 0.86,
      "years": 21
     },
@@ -383,10 +383,10 @@
    },
    "_now": {
     "month": "2026-11",
-    "trend": 0.9964,
-    "stretch": 1.0817,
-    "dd": -0.0159,
-    "mom": -0.0
+    "trend": 0.9963,
+    "stretch": 1.0818,
+    "dd": -0.016,
+    "mom": -0.0001
    }
   },
   "OTHER": {
@@ -458,7 +458,7 @@
     },
     "2022": {
      "ic": -0.014,
-     "cheapest": 0.0045,
+     "cheapest": 0.0044,
      "most_expensive": 0.0281
     },
     "2023": {
@@ -469,7 +469,7 @@
     "2024": {
      "ic": 0.041,
      "cheapest": -0.0022,
-     "most_expensive": -0.0094
+     "most_expensive": -0.0093
     },
     "2025": {
      "ic": -0.098,
@@ -509,7 +509,7 @@
     },
     "2023": {
      "ic": -0.066,
-     "cheapest": -0.0008,
+     "cheapest": -0.0009,
      "most_expensive": -0.0034
     }
    }
